@@ -997,16 +997,10 @@ vendor/bin/batterysecret
 vendor/etc/init/hw/init.batterysecret.rc
 
 # Display
-vendor/bin/hw/vendor.qti.hardware.display.composer-service;DISABLE_CHECKELF
 vendor/lib64/libclient2slpi.notifier.so
 vendor/lib64/libdisplayconfig.qti.so
 vendor/lib64/libhdrdynamic.so
 vendor/lib64/libhdrdynamicootf.so
-vendor/lib64/libsdedrm.so;MODULE_SUFFIX=_xiaomi;OVERRIDES=libsdedrm
-vendor/lib64/libsdm-disp-vndapis.so;MODULE_SUFFIX=_xiaomi;OVERRIDES=libsdm-disp-vndapis
-vendor/lib64/libsdmcore.so;MODULE_SUFFIX=_xiaomi;OVERRIDES=libsdmcore
-vendor/lib64/libsdmextension.so;MODULE_SUFFIX=_xiaomi;OVERRIDES=libsdmextension
-vendor/lib64/libsdmutils.so;MODULE_SUFFIX=_xiaomi;OVERRIDES=libsdmutils
 
 # Displayfeature
 odm/lib64/libhdrmode.so
@@ -1036,7 +1030,6 @@ vendor/lib64/libsdr2hdr.so
 vendor/lib64/libsre.so
 vendor/lib64/libtruetone.so
 vendor/lib64/libvideomode.so
-vendor/lib64/vendor.xiaomi.hardware.displayfeature@1.0.so;MODULE_SUFFIX=_vendor
 
 # Display calibration
 vendor/etc/display/qdcm_calib_data_xiaomi_36_02_0a_video_mode_dsc_dsi_panel.json
