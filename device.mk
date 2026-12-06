@@ -35,7 +35,9 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/dolby/dax-default.xml:$(TARGET_COPY_OUT_VENDOR)/etc/dolby/dax-default.xml
 
 # Fingerprint
-TARGET_USES_MFP_DAEMON := true
+PRODUCT_VENDOR_PROPERTIES += \
+    persist.vendor.fingerprint.sensor_location=1080|920|210|local:4630946370515662721,1080|920|210|local:4630946480857061761 \
+    persist.vendor.fingerprint.type=side
 
 # Init scripts
 PRODUCT_COPY_FILES += \

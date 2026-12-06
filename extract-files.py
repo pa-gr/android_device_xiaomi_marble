@@ -76,7 +76,6 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/libmmhardware.so',
     ): blob_fixup().replace_needed('libaudioroute.so', 'libaudioroute-v34.so'),
     (
-        'vendor/bin/hw/mfp-daemon',
         'vendor/lib64/hw/audio.primary.taro.so',
         'vendor/lib64/hw/displayfeature.default.so',
         'vendor/lib64/libmi-stc-HW-modulate.so',

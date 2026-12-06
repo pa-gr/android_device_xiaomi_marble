@@ -1066,12 +1066,8 @@ vendor/etc/mi_gc_3.txt
 vendor/etc/snapdragon_color_libs_config.xml
 
 # Fingerprint
-vendor/bin/hw/mfp-daemon
-vendor/etc/init/init.mfp-daemon.rc
-vendor/etc/vintf/manifest/AHBF@2.1-service.xml
-vendor/lib64/com.fingerprints.extension@3.0.so
-vendor/lib64/hw/fingerprint.fpc.so
-vendor/lib64/hw/fingerprint.goodix.so
+vendor/lib64/hw/fingerprint.fpc.so:vendor/lib64/hw/fingerprint.fpc.default.so;FIX_SONAME
+vendor/lib64/hw/fingerprint.goodix.so:vendor/lib64/hw/fingerprint.goodix.default.so;FIX_SONAME
 vendor/lib64/libgf_ca.so
 vendor/lib64/libgf_hal.so
 vendor/lib64/libgoodixhwfingerprint.so
